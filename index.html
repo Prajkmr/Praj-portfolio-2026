@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" id="dynamic-favicon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prajwals Portfolio</title>
+    <script>
+      window.addEventListener('load', () => {
+        document.fonts.ready.then(() => {
+          const canvas = document.createElement('canvas');
+          canvas.width = 100;
+          canvas.height = 100;
+          const ctx = canvas.getContext('2d');
+          
+          // Background
+          ctx.fillStyle = '#0f172a';
+          ctx.beginPath();
+          ctx.roundRect(0, 0, 100, 100, 20);
+          ctx.fill();
+          
+          // Text settings
+          ctx.font = 'bold 55px "Harrington", "Cinzel Decorative", cursive';
+          ctx.textBaseline = 'middle';
+          ctx.textAlign = 'center';
+          
+          // Draw 'P'
+          ctx.fillStyle = '#ffffff';
+          ctx.fillText('P', 38, 55);
+          
+          // Draw 'K'
+          ctx.fillStyle = '#22d3ee';
+          ctx.fillText('K', 66, 55);
+          
+          // Update favicon
+          const link = document.getElementById('dynamic-favicon');
+          if (link) {
+            link.href = canvas.toDataURL('image/png');
+            link.type = 'image/png';
+          }
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

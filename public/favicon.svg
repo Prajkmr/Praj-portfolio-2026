@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&amp;display=swap');
+      .logo-text {
+        font-family: "Harrington", "Cinzel Decorative", cursive;
+        font-weight: 700;
+        font-size: 55px;
+      }
+    </style>
+  </defs>
+  <rect width="100" height="100" rx="20" fill="#0f172a"/>
+  <text x="50" y="55" class="logo-text" text-anchor="middle" dominant-baseline="central">
+    <tspan fill="#ffffff" dx="-2">P</tspan><tspan fill="#22d3ee" dx="2">K</tspan>
+  </text>
+</svg>
