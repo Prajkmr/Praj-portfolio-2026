@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'motion/react';
-import { Mail, Phone, Linkedin, MapPin } from 'lucide-react';
+import { Mail, Linkedin, MapPin } from 'lucide-react';
 import { resumeData } from '../data/resume';
 import { useState, useEffect } from 'react';
 
@@ -60,16 +60,9 @@ export default function Hero() {
 
           <span className="hidden sm:inline text-slate-600">•</span>
 
-          <a href={`tel:${personal.contact.phone}`} className="flex items-center gap-2 hover:text-cyan-300 transition-colors">
-            <Phone className="w-4 h-4 text-cyan-500" />
-            <span>{personal.contact.phone}</span>
-          </a>
-
-          <span className="hidden sm:inline text-slate-600">•</span>
-
-          <a href={`tel:${personal.contact.phoneIndia}`} className="flex items-center gap-2 hover:text-cyan-300 transition-colors">
-            <Phone className="w-4 h-4 text-cyan-500" />
-            <span>{personal.contact.phoneIndia}</span>
+          <a href="mailto:hello@prajwalkumar.online" className="flex items-center gap-2 hover:text-cyan-300 transition-colors">
+            <Mail className="w-4 h-4 text-cyan-500" />
+            <span>hello@prajwalkumar.online</span>
           </a>
 
           <span className="hidden sm:inline text-slate-600">•</span>
